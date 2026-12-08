@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DPO Trainer — поддержка / Support</title>
+<style>
+:root{--bg:#0b1630;--card:#132a58;--ink:#e8eefc;--mute:#9fb0d0;--acc:#4fd8e3;--hot:#ffa043;--line:#244078}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(#0b1630,#0e1d40);min-height:100vh;color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}h1{font-size:26px;line-height:1.25;margin:8px 0 4px}h2{font-size:18px;margin:26px 0 6px;color:var(--acc)}
+.lg{display:flex;gap:6px;margin:0 0 12px}.lg button{padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.lg button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#0b1630}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}.mute{color:var(--mute)}a{color:var(--acc)}
+[data-l]{display:none}html[data-lang=ru] [data-l=ru],html[data-lang=en] [data-l=en]{display:block}
+details{margin:8px 0}summary{cursor:pointer;font-weight:600}
+</style>
+<script>(function(){var q=location.hash.slice(1)||((navigator.language||'').slice(0,2)==='ru'?'ru':'en');if(q!=='ru')q='en';document.documentElement.setAttribute('data-lang',q);document.documentElement.lang=q})();</script>
+</head>
+<body>
+<main>
+<div class="lg"><button data-set="ru">RU</button><button data-set="en">EN</button></div>
+
+<section data-l="ru">
+<h1>DPO Trainer — поддержка</h1>
+<p class="mute">Карманный тренажёр оператора динамического позиционирования: пульт DP, инструктор, аварии, тест. Работает без интернета.</p>
+<div class="card"><b>Написать нам:</b> <a href="mailto:facmodo111@gmail.com">facmodo111@gmail.com</a><br><span class="mute">Опишите, что случилось, какой у вас телефон и версия приложения.</span></div>
+<h2>Частые вопросы</h2>
+<details><summary>Сколько стоит?</summary><p>Первые 3 дня всё открыто бесплатно. Потом — одна покупка полной версии в Google Play или App Store. Это не подписка: повторных списаний нет.</p></details>
+<details><summary>Сменил телефон — как вернуть покупку?</summary><p>Войдите в тот же аккаунт Google или Apple, откройте приложение и нажмите «Восстановить покупку».</p></details>
+<details><summary>Где хранятся мои данные?</summary><p>Только на вашем телефоне. Мы их не видим и никуда не отправляем.</p></details>
+<details><summary>Нужен ли интернет?</summary><p>Нет. Интернет нужен только для покупки и её проверки магазином.</p></details>
+<details><summary>Это официальный тренажёр?</summary><p>Нет. Это учебный тренажёр для самоподготовки: модель судна и данные условные. Он не заменяет одобренный курс DP и практику на судне и не связан ни с одним производителем DP-систем.</p></details>
+<h2>Документы</h2>
+<p><a href="privacy.html">Политика конфиденциальности</a> · <a href="terms.html">Условия использования</a></p>
+</section>
+
+<section data-l="en">
+<h1>DPO Trainer — support</h1>
+<p class="mute">A pocket trainer for Dynamic Positioning Operators: DP console, instructor, failures and exams. Works offline.</p>
+<div class="card"><b>Contact us:</b> <a href="mailto:facmodo111@gmail.com">facmodo111@gmail.com</a><br><span class="mute">Tell us what happened, which phone you use and the app version.</span></div>
+<h2>FAQ</h2>
+<details><summary>How much does it cost?</summary><p>Everything is free for the first 3 days. After that, unlock the full version with one purchase in Google Play or the App Store. It is not a subscription: no repeat charges.</p></details>
+<details><summary>New phone — how do I get my purchase back?</summary><p>Sign in with the same Google or Apple account, open the app and tap “Restore purchase”.</p></details>
+<details><summary>Where is my data stored?</summary><p>Only on your phone. We never see it or send it anywhere.</p></details>
+<details><summary>Do I need internet?</summary><p>No. Internet is only needed to buy the full version and for the store to confirm it.</p></details>
+<details><summary>Is this an official simulator?</summary><p>No. It is a self-study training tool with a generic vessel model and data. It does not replace an approved DP course or sea time and is not affiliated with any DP system manufacturer.</p></details>
+<h2>Documents</h2>
+<p><a href="privacy.html">Privacy policy</a> · <a href="terms.html#en">Terms of use</a></p>
+</section>
+</main>
+<script>document.querySelectorAll('.lg button').forEach(function(b){var l=b.dataset.set;b.setAttribute('aria-pressed',document.documentElement.dataset.lang===l);b.onclick=function(){document.documentElement.dataset.lang=l;document.documentElement.lang=l;history.replaceState(null,'','#'+l);document.querySelectorAll('.lg button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})}});</script>
+</body>
+</html>
